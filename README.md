@@ -1,10 +1,12 @@
+> Maintained in [chirag127/x-tabsync-notes-userscript](https://github.com/chirag127/x-tabsync-notes-userscript). [Install](https://raw.githubusercontent.com/chirag127/x-tabsync-notes-userscript/main/x-tabsync-notes.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+
 # 📝 TabSync Notes
 
 Cross-tab scratch notes and clipboard sharing for **ScriptCat**. Save the current page or a selection as a note from any tab, and it appears live in every other open tab.
 
 ## Install
 First read the shared **[userscript install guide](https://github.com/chirag127/userscript-install-guide)** (how to set up ScriptCat/Tampermonkey). Then click:
-**[Install x-tabsync-notes.user.js](https://github.com/chirag127/x-tabsync-notes-userscript/raw/main/x-tabsync-notes.user.js)**
+**[Install x-tabsync-notes.user.js](https://raw.githubusercontent.com/chirag127/x-tabsync-notes-userscript/main/x-tabsync-notes.user.js)**
 
 > Best experience in **ScriptCat** — it provides the cross-tab change events and the settings toggles. Under Tampermonkey/Violentmonkey the script still runs on defaults.
 
@@ -35,17 +37,3 @@ Everything stays in your own browser profile, under the `tsn:` storage prefix. N
 
 ## License
 [MIT](LICENSE) © 2026 chirag127
-
-<!-- docs-single-source -->
-## 📚 Documentation
-
-Documentation for this repository lives in the umbrella workspace, in exactly **one** place:
-
-| What | Where |
-|------|-------|
-| This script's note | [`docs/okf/scripts/x-tabsync-notes-userscript.md`](../../../../../docs/okf/scripts/x-tabsync-notes-userscript.md) |
-| All notes, catalogued | [`docs/okf/index.md`](../../../../../docs/okf/index.md) |
-| Shared knowledge | [`docs/okf/concepts/`](../../../../../docs/okf/concepts/) |
-
-It is **not** copied into this repository. Nothing in this workspace is duplicated: one
-document, one file. Verify with `node c:\ws\scripts\check-okf.mjs`.

@@ -7,11 +7,10 @@
 // @license      MIT
 // @match        https://*/*
 // @match        http://*/*
-// @icon         https://raw.githubusercontent.com/chirag127/x-tabsync-notes-userscript/main/icon.svg
 // @homepageURL  https://github.com/chirag127/x-tabsync-notes-userscript
-// @supportURL   https://github.com/chirag127/x-tabsync-notes-userscript/issues
-// @downloadURL  https://github.com/chirag127/x-tabsync-notes-userscript/raw/main/x-tabsync-notes.user.js
-// @updateURL    https://github.com/chirag127/x-tabsync-notes-userscript/raw/main/x-tabsync-notes.user.js
+// @supportURL  https://github.com/chirag127/x-tabsync-notes-userscript/issues
+// @downloadURL  https://raw.githubusercontent.com/chirag127/x-tabsync-notes-userscript/main/x-tabsync-notes.user.js
+// @updateURL  https://raw.githubusercontent.com/chirag127/x-tabsync-notes-userscript/main/x-tabsync-notes.user.js
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_setValues
