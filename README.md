@@ -37,3 +37,24 @@ Everything stays in your own browser profile, under the `tsn:` storage prefix. N
 
 ## License
 [MIT](LICENSE) © 2026 chirag127
+
+## Development
+
+There is no build, no dependencies and no test suite. The file `x-tabsync-notes.user.js` is the product.
+
+- Syntax check: `node --check x-tabsync-notes.user.js` (prints nothing and exits 0 when healthy).
+- Manual test: install in ScriptCat, open two tabs, save a note in one, and confirm it appears in the other.
+- Release: bump `@version` in the metadata block and push to `main`. Managers update from `@updateURL`.
+
+## Configuration
+
+Settings are stored under the `tsn:settings` key: `notifyOnRemoteAdd` (default on), `copyOnCapture` (default off) and `panelPos` (last dragged panel position). Each note is stored under `tsn:note:<id>`. Every write also bumps `tsn:signal`.
+
+## Project layout
+
+| Path | Purpose |
+|------|---------|
+| `x-tabsync-notes.user.js` | The userscript |
+| `AGENTS.md` | Agent instructions |
+| `okf/` | Durable knowledge bundle |
+| `LICENSE` | MIT license |
